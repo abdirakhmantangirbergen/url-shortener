@@ -1,1 +1,1 @@
-# No external dependencies required for url-shortener
+prometheus-client==0.26.0
