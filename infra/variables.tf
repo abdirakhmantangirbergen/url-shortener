@@ -1,7 +1,7 @@
 variable "image" {
   description = "Container image of the url-shortener service pinned by full commit SHA"
   type        = string
-  default     = "ghcr.io/abdirakhmantangirbergen/url-shortener:bf9bacda2eef5bca12e4091b427bd39d311f81ca"
+  default     = "ghcr.io/abdirakhmantangirbergen/url-shortener:74c8e708e1cb5e0920fead1a692883f7874cdf3b"
 }
 
 variable "internal_port" {
